@@ -4,9 +4,9 @@ version = "0.1.2"
 description = "Shared lib for quizy services"
 readme = "README.md"
 authors = [
-    { name = "ltmaksb", email = "mbychyniuk@gmail.com" }
+    { name = "imaksb", email = "mbychyniuk@gmail.com" }
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.12,<3.14"
 dependencies = [
     "fastapi[standard]>=0.120.0",
     "pydantic>=2.12.3",
